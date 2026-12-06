@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFF8F8">
+<title>Za Mašu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&amp;family=DM+Serif+Display:ital@0;1&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+html,body{max-width:100%;overflow-x:hidden}body{margin:0;background:#FFF8F8;-webkit-text-size-adjust:100%;text-size-adjust:100%}img,video{max-width:100%}
+a{color:#A3294F}a:hover{color:#7E1F3D}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.18)}30%{transform:scale(1)}45%{transform:scale(1.12)}}
+@keyframes zoomIn{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+.pol{background:#fff;margin:0;padding:10px 10px 0;border:1px solid #EFD9DF;transform:rotate(var(--r));transition:transform .4s cubic-bezier(.34,1.56,.64,1);position:relative}
+.mason .pol{transform:rotate(calc(var(--r) * .4))}
+.pol:hover,.pbtn:focus-visible .pol,.mason .pol:hover,.mason .pbtn:focus-visible .pol{transform:rotate(0) scale(1.05) translateY(-4px);z-index:3}
+.pimg{display:block;width:100%;height:auto;object-fit:cover;background:#EADDE1}
+.cq{width:100%}
+.hero-mob{display:none}
+.cgrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;width:100%;max-width:880px}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 40px}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;box-sizing:border-box;background:#EADDE1;color:#6A5A60;font:700 11px/1.4 Nunito,sans-serif;letter-spacing:.08em}
+.pbtn{all:unset;display:block;cursor:zoom-in;break-inside:avoid;margin-bottom:34px}.pbtn:focus-visible{outline:3px solid #C23A62;outline-offset:6px}
+.reveal{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) both}.beat{animation:beat 1.6s ease-in-out infinite}.zoom{animation:zoomIn .3s cubic-bezier(.2,.8,.2,1) both}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:8px;background:#C23A62;color:#fff;font:700 17px Nunito,sans-serif;text-decoration:none;transition:background .2s}.btn:hover{background:#A3294F;color:#fff}
+.tl-row{display:grid;grid-template-columns:minmax(0,1fr) 72px minmax(0,1fr);align-items:center;gap:0 20px}
+.tl-line{position:absolute;top:0;bottom:0;left:calc(50% - 1px);border-left:1px solid #E3C3CD}
+.ibtn{all:unset;box-sizing:border-box;width:52px;height:52px;border-radius:8px;display:flex;align-items:center;justify-content:center;background:#FCEEF1;color:#A3294F;cursor:pointer;transition:background .2s}.ibtn:hover{background:#F7DCE3}.ibtn:focus-visible{outline:3px solid #C23A62}
+.pill{all:unset;box-sizing:border-box;border:1px solid #F0D5DC;cursor:pointer;min-height:48px;padding:0 20px;border-radius:8px;font:700 15px Nunito,sans-serif;display:flex;align-items:center;transition:background .2s}.pill:focus-visible{outline:3px solid #C23A62}
+@media (max-width:1099px){.hero-side{display:none!important}.hero-mob{display:block}}
+@media (max-width:767px){.hero{min-height:0!important}.sec{padding:96px 20px!important}.tl-text{text-align:left!important;padding:0!important}.tl-text p{margin-left:0!important}.mason{columns:2!important;column-gap:16px!important}.mason .pbtn{margin-bottom:20px}.mason figcaption{font-size:18px!important}.cval{font-size:40px!important}.clab{font-size:11px!important;letter-spacing:.12em!important}.letter{padding:44px 22px!important}.topbar{padding:0 16px!important;letter-spacing:.2em!important}.tl-row{grid-template-columns:44px minmax(0,1fr);gap:20px 8px}.tl-row>*{grid-column:2}.tl-row>.dot{grid-column:1;grid-row:1/span 2;align-self:start}.tl-line{left:21px}.hero-side{display:none}.cgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.hero-mob{display:block}.tl-row .pol{width:48%!important}.vgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}.tl-row .pol{margin:0!important;width:46%!important;transform:rotate(calc(var(--r) * .17))!important}.tl-row .pol+.pol{margin:36px 0 0 6%!important}.mason .pol{transform:rotate(calc(var(--r) * .3))!important}}
+@media (max-width:767px){.lbp,.lbn{position:absolute;bottom:12px}.lbp{left:calc(50% - 64px)}.lbn{right:calc(50% - 64px)}.lbimg{max-width:86vw!important;max-height:70vh!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+
+
+@keyframes shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+@keyframes shake2{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+@keyframes floatEnv{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-10px) rotate(1.5deg)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.env{animation:floatEnv 4s ease-in-out infinite}
+.seal{animation:pulse 1.8s ease-in-out infinite}
+.shake{animation:shake .45s ease-in-out}.shake2{animation:shake2 .45s ease-in-out}
+.flap{transform-origin:top center;transition:transform .8s cubic-bezier(.6,0,.3,1)}
+.letter{transition:transform 1s cubic-bezier(.2,.8,.2,1) .5s}
+.code{font:700 26px Nunito,sans-serif;letter-spacing:.5em;text-align:center;width:min(220px,100%);min-height:52px;box-sizing:border-box;padding:12px 0 12px .5em;border-radius:8px;border:1px solid #E3C3CD;background:#fff;color:#2B2427;outline:none}
+.code:focus{border-color:#C23A62;outline:2px solid #C23A62;outline-offset:2px}
+.go{font:700 17px Nunito,sans-serif;min-height:48px;padding:0 28px;border-radius:8px;border:0;background:#C23A62;color:#fff;cursor:pointer;transition:background .2s}
+.go:hover{background:#A3294F}.go:focus-visible{outline:3px solid #C23A62;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+[hidden]{display:none!important}
+.cq{width:100%}
+#lock{position:fixed;inset:0;z-index:100;overflow:auto;background:#FFF8F8;transition:opacity .5s}
+#lock.out{opacity:0;pointer-events:none}
+body.locked{overflow:hidden}
+</style>
+</head>
+<body class="locked">
+<div style="font-family: Nunito, sans-serif; color: #2B2427; background: #FFF8F8; overflow-x: hidden">
+<div class="cq">
+<!-- HERO -->
+<section class="hero" style="position: relative; min-height: 1000px; background: #FFF8F8; color: #2B2427; display: flex; flex-direction: column; overflow: hidden">
+<div class="topbar" style="height: 56px; border-bottom: 1px solid #F0D5DC; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 28px; font-size: 12px; letter-spacing: .3em; color: #A3294F"><span>MAŠA &amp; DRAGAN</span><span>2024 - ∞</span></div>
+<div style="flex: 1; position: relative; display: flex; align-items: center; justify-content: center; padding: 64px 24px">
+<div class="hero-side" style="position: absolute; left: 4%; top: 64px">
+<figure class="pol reveal" style="--r: -5deg; width: 190px; animation-delay: .3s"><img class="pimg" src="assets/27626087.jpg" alt="Mi sa belim ružama" style="aspect-ratio: 4/5; object-fit: cover"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">💍</figcaption></figure>
+<figure class="pol reveal" style="--r: 4deg; width: 160px; margin: 18px 0 0 60px; animation-delay: .5s"><img class="pimg" src="assets/586faefb.jpg" alt="Poljubac ispred Parlamenta u Budimpešti" style="aspect-ratio: 1; object-position: center 62%"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">💋</figcaption></figure>
+<figure class="pol reveal" style="--r: -3deg; width: 150px; margin: 18px 0 0 10px; animation-delay: .7s"><video src="assets/v-baklje.mp4" poster="assets/v-baklje.jpg" muted="" loop="" playsinline="" autoplay="" preload="metadata" aria-label="baklje i ruže" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #EADDE1"></video><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">baklje i ruže</figcaption></figure>
+</div>
+<div class="hero-side" style="position: absolute; right: 4%; top: 64px; display: flex; flex-direction: column; align-items: flex-end">
+<figure class="pol reveal" style="--r: 5deg; width: 180px; animation-delay: .4s"><img class="pimg" src="assets/8ea1d48d.jpg" alt="Mi među balonima" style="aspect-ratio: 4/5"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">mi smo ti<br></figcaption></figure>
+<figure class="pol reveal" style="--r: -4deg; width: 170px; margin: 18px 50px 0 0; animation-delay: .6s"><img class="pimg" src="assets/b693d622.jpg" alt="Poljubac u obraz na rođendanu" style="aspect-ratio: 1; object-position: center 35%"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">osamnaest</figcaption></figure>
+<figure class="pol reveal" style="--r: 3deg; width: 150px; margin: 18px 10px 0 0; animation-delay: .8s"><video src="assets/v-mace.mp4" poster="assets/v-mace.jpg" muted="" loop="" playsinline="" autoplay="" preload="metadata" aria-label="mače" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #EADDE1"></video><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">mače</figcaption></figure>
+</div>
+<div style="position: relative; text-align: center; max-width: 640px; display: flex; flex-direction: column; align-items: center; gap: 20px">
+<p style="margin: 0; font-size: 13px; letter-spacing: .4em; color: #A3294F">NAŠA PRIČA</p>
+<h1 style="margin: 0; font: 400 clamp(3.25rem, 9vw, 7rem)/0.95 'DM Serif Display', serif; letter-spacing: -0.02em; overflow-wrap: anywhere">Maša <em style="color: #E0527A">&amp;</em> Dragan</h1>
+
+<a href="#pocetak" class="btn" style="margin-top: 12px">Kreni od početka</a>
+<div class="hero-mob" style="width: 100%; max-width: 420px; margin-top: 28px"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 16px"><figure class="pol reveal" style="--r: -3deg"><video src="assets/v-baklje.mp4" poster="assets/v-baklje.jpg" muted="" loop="" playsinline="" autoplay="" preload="metadata" aria-label="baklje i ruže" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #EADDE1"></video><figcaption style="font: 700 20px Caveat, cursive; text-align: center; padding: 6px 0 10px; color: #2B2427">baklje i ruže</figcaption></figure><figure class="pol reveal" style="--r: 3deg"><img class="pimg" src="assets/27626087.jpg" alt="Mi sa belim ružama" style="aspect-ratio: 4/5; object-position: center"><figcaption style="font: 700 20px Caveat, cursive; text-align: center; padding: 6px 0 10px; color: #2B2427">💍</figcaption></figure><figure class="pol reveal" style="--r: 2deg"><img class="pimg" src="assets/586faefb.jpg" alt="Poljubac ispred Parlamenta u Budimpešti" style="aspect-ratio: 4/5; object-position: center 60%"><figcaption style="font: 700 20px Caveat, cursive; text-align: center; padding: 6px 0 10px; color: #2B2427">💋</figcaption></figure><figure class="pol reveal" style="--r: -2deg"><img class="pimg" src="assets/8ea1d48d.jpg" alt="Mi među balonima" style="aspect-ratio: 4/5; object-position: center"><figcaption style="font: 700 20px Caveat, cursive; text-align: center; padding: 6px 0 10px; color: #2B2427">mi smo ti</figcaption></figure><figure class="pol reveal" style="--r: -3deg"><img class="pimg" src="assets/b693d622.jpg" alt="Poljubac u obraz na rođendanu" style="aspect-ratio: 4/5; object-position: center 35%"><figcaption style="font: 700 20px Caveat, cursive; text-align: center; padding: 6px 0 10px; color: #2B2427">osamnaest</figcaption></figure><figure class="pol reveal" style="--r: 3deg"><video src="assets/v-mace.mp4" poster="assets/v-mace.jpg" muted="" loop="" playsinline="" autoplay="" preload="metadata" aria-label="mače" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #EADDE1"></video><figcaption style="font: 700 20px Caveat, cursive; text-align: center; padding: 6px 0 10px; color: #2B2427">mače</figcaption></figure></div></div>
+</div>
+</div>
+<div style="min-height: 56px; border-top: 1px solid #F0D5DC; display: flex; align-items: center; justify-content: center; text-align: center; padding: 8px 16px; box-sizing: border-box; font-size: 12px; letter-spacing: .3em; color: #A3294F">S DRUGE STRANE JASTUKA · BAJAGA</div>
+</section>
+
+<!-- BROJAČ -->
+<section class="sec" style="background: #FCEEF1; color: #2B2427; padding: 112px 24px 120px; border-top: 1px solid #F0D5DC; border-bottom: 1px solid #F0D5DC">
+<div class="reveal" style="max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center">
+<p style="margin: 0 0 14px; font-size: 13px; letter-spacing: .4em; color: #A3294F">OD 6. 12. 2024.</p>
+<p style="margin: 0; font: 700 34px Caveat, cursive; color: #6E5F64">zajedno smo već</p>
+<div style="display: flex; align-items: center; gap: clamp(8px, 3vw, 18px); margin: 4px 0 0; max-width: 100%">
+<svg class="beat" width="44" height="44" viewBox="0 0 24 24" fill="#E0527A" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.8 4.5c2.2 0 3.6 1.3 5.2 3.2 1.6-1.9 3-3.2 5.2-3.2 3.8 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21z"></path></svg>
+<span style="font: 400 clamp(5rem, 22vw, 11.5rem)/1 'DM Serif Display', serif; color: #C23A62; letter-spacing: -0.02em; font-variant-numeric: tabular-nums" id="tot"></span>
+<svg class="beat" width="44" height="44" viewBox="0 0 24 24" fill="#E0527A" aria-hidden="true" style="animation-delay: .8s"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.8 4.5c2.2 0 3.6 1.3 5.2 3.2 1.6-1.9 3-3.2 5.2-3.2 3.8 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21z"></path></svg>
+</div>
+<p style="margin: 6px 0 56px; font: 400 32px 'DM Serif Display', serif"><em id="totw"></em></p>
+<div id="units" class="cgrid" role="timer" aria-label="Koliko smo zajedno">
+
+</div>
+<p style="margin: 40px 0 0; font: 700 26px Caveat, cursive; color: #6E5F64">i brojimo dalje</p>
+</div>
+</section>
+
+
+<!-- POGLAVLJE II -->
+<section id="pocetak" class="sec" style="max-width: 1100px; margin: 0 auto; padding: 120px 24px 128px; box-sizing: border-box">
+<div style="text-align: center; margin-bottom: 72px">
+
+<h2 style="margin: 0; font: 400 clamp(2.25rem, 8vw, 3.5rem)/1.05 'DM Serif Display', serif">Kako smo stigli dovde</h2>
+</div>
+<div style="position: relative; display: flex; flex-direction: column; gap: 96px">
+<div class="tl-line" aria-hidden="true"></div>
+
+<div class="tl-row reveal">
+
+<div class="tl-text" style="text-align: right; padding-right: 12px"><span style="display: inline-block; background: #FCE1E8; color: #A3294F; font-weight: 700; font-size: 14px; letter-spacing: .06em; border-radius: 8px; padding: 6px 14px">6. 12. 2024.</span><h3 style="margin: 14px 0 10px; font: 400 clamp(1.75rem, 6vw, 2.25rem)/1.1 'DM Serif Display', serif">Postali smo „mi&quot;</h3><p style="margin: 0 0 0 auto; max-width: 52ch; font-size: 17px; line-height: 1.65; color: #625A5D">Dan od kog brojimo.</p></div>
+
+
+<div class="dot" style="display: flex; justify-content: center"><div style="width: 44px; height: 44px; border-radius: 50%; background: #fff; border: 1px solid #E3C3CD; box-sizing: border-box; display: flex; align-items: center; justify-content: center"><svg class="beat" width="20" height="20" viewBox="0 0 24 24" fill="#E0527A" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.8 4.5c2.2 0 3.6 1.3 5.2 3.2 1.6-1.9 3-3.2 5.2-3.2 3.8 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21z"></path></svg></div></div>
+
+<div style="display: flex; padding: 10px 0"><figure class="pol" style="--r: 3deg; width: 52%"><img class="pimg" src="assets/918c7d3a.jpg" alt="kauč" loading="lazy" style="aspect-ratio: 4/5"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px">kauč</figcaption></figure><figure class="pol" style="--r: -3deg; width: 42%; margin: 50px 0 0 6%"><img class="pimg" src="assets/4550b0ae.jpg" alt="😴" loading="lazy" style="aspect-ratio: 1"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px">😴</figcaption></figure></div>
+
+
+</div>
+
+<div class="tl-row reveal">
+
+
+<div style="display: flex; justify-content: flex-end; padding: 10px 0"><figure class="pol" style="--r: -3deg; width: 52%"><img class="pimg" src="assets/586faefb.jpg" alt="Parlament noću" loading="lazy" style="aspect-ratio: 4/5"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px">Parlament noću</figcaption></figure><figure class="pol" style="--r: 3deg; width: 42%; margin: 50px 0 0 6%"><img class="pimg" src="assets/a6b665c3.jpg" alt="stepenice u Budimu" loading="lazy" style="aspect-ratio: 1"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px">stepenice u Budimu</figcaption></figure></div>
+
+<div class="dot" style="display: flex; justify-content: center"><div style="width: 44px; height: 44px; border-radius: 50%; background: #fff; border: 1px solid #E3C3CD; box-sizing: border-box; display: flex; align-items: center; justify-content: center"><svg class="beat" width="20" height="20" viewBox="0 0 24 24" fill="#E0527A" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.8 4.5c2.2 0 3.6 1.3 5.2 3.2 1.6-1.9 3-3.2 5.2-3.2 3.8 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21z"></path></svg></div></div>
+
+
+<div class="tl-text" style="padding-left: 12px"><span style="display: inline-block; background: #FCE1E8; color: #A3294F; font-weight: 700; font-size: 14px; letter-spacing: .06em; border-radius: 8px; padding: 6px 14px">6. 12. 2025.</span><h3 style="margin: 14px 0 10px; font: 400 clamp(1.75rem, 6vw, 2.25rem)/1.1 'DM Serif Display', serif">Budimpešta, prva godišnjica</h3><p style="margin: 0; max-width: 52ch; font-size: 17px; line-height: 1.65; color: #625A5D">Prvu godišnjicu smo proslavili u Budimpešti.</p></div>
+
+</div>
+
+<div class="tl-row reveal">
+
+<div class="tl-text" style="text-align: right; padding-right: 12px"><span style="display: inline-block; background: #FCE1E8; color: #A3294F; font-weight: 700; font-size: 14px; letter-spacing: .06em; border-radius: 8px; padding: 6px 14px">11. 3. i 2. 7. 2026.</span><h3 style="margin: 14px 0 10px; font: 400 clamp(1.75rem, 6vw, 2.25rem)/1.1 'DM Serif Display', serif">Postali smo punoletni</h3><p style="margin: 0 0 0 auto; max-width: 52ch; font-size: 17px; line-height: 1.65; color: #625A5D">Ti u martu, ja u julu.</p></div>
+
+
+<div class="dot" style="display: flex; justify-content: center"><div style="width: 44px; height: 44px; border-radius: 50%; background: #fff; border: 1px solid #E3C3CD; box-sizing: border-box; display: flex; align-items: center; justify-content: center"><svg class="beat" width="20" height="20" viewBox="0 0 24 24" fill="#E0527A" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.8 4.5c2.2 0 3.6 1.3 5.2 3.2 1.6-1.9 3-3.2 5.2-3.2 3.8 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21z"></path></svg></div></div>
+
+<div style="display: flex; padding: 10px 0"><figure class="pol" style="--r: 3deg; width: 52%"><img class="pimg" src="assets/b693d622.jpg" alt="tvoj 18." loading="lazy" style="aspect-ratio: 4/5"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px">tvoj 18.</figcaption></figure><figure class="pol" style="--r: -3deg; width: 42%; margin: 50px 0 0 6%"><img class="pimg" src="assets/8ea1d48d.jpg" alt="moj 18." loading="lazy" style="aspect-ratio: 1"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px">moj 18.</figcaption></figure></div>
+
+
+</div>
+
+<div class="tl-row reveal">
+
+
+<div style="display: flex; justify-content: flex-end; padding: 10px 0"><figure class="pol" style="--r: -3deg; width: 52%"><img class="pimg" src="assets/f6293f0b.jpg" alt="Monako" loading="lazy" style="aspect-ratio: 4/5"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px">Monako</figcaption></figure><figure class="pol" style="--r: 3deg; width: 42%; margin: 50px 0 0 6%"><img class="pimg" src="assets/5d3956f2.jpg" alt="pica u Nici" loading="lazy" style="aspect-ratio: 1"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px">pica u Nici</figcaption></figure></div>
+
+<div class="dot" style="display: flex; justify-content: center"><div style="width: 44px; height: 44px; border-radius: 50%; background: #fff; border: 1px solid #E3C3CD; box-sizing: border-box; display: flex; align-items: center; justify-content: center"><svg class="beat" width="20" height="20" viewBox="0 0 24 24" fill="#E0527A" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.8 4.5c2.2 0 3.6 1.3 5.2 3.2 1.6-1.9 3-3.2 5.2-3.2 3.8 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21z"></path></svg></div></div>
+
+
+<div class="tl-text" style="padding-left: 12px"><span style="display: inline-block; background: #FCE1E8; color: #A3294F; font-weight: 700; font-size: 14px; letter-spacing: .06em; border-radius: 8px; padding: 6px 14px">jun 2026.</span><h3 style="margin: 14px 0 10px; font: 400 clamp(1.75rem, 6vw, 2.25rem)/1.1 'DM Serif Display', serif">Nica i Monako</h3><p style="margin: 0; max-width: 52ch; font-size: 17px; line-height: 1.65; color: #625A5D">Pred moj 18. rođendan otišli smo u Nicu i Monako.</p></div>
+
+</div>
+
+<div class="tl-row reveal">
+
+<div class="tl-text" style="text-align: right; padding-right: 12px"><span style="display: inline-block; background: #FCE1E8; color: #A3294F; font-weight: 700; font-size: 14px; letter-spacing: .06em; border-radius: 8px; padding: 6px 14px">kraj jula 2026.</span><h3 style="margin: 14px 0 10px; font: 400 clamp(1.75rem, 6vw, 2.25rem)/1.1 'DM Serif Display', serif">Budva</h3><p style="margin: 0 0 0 auto; max-width: 52ch; font-size: 17px; line-height: 1.65; color: #625A5D">More u Budvi.</p></div>
+
+
+<div class="dot" style="display: flex; justify-content: center"><div style="width: 44px; height: 44px; border-radius: 50%; background: #fff; border: 1px solid #E3C3CD; box-sizing: border-box; display: flex; align-items: center; justify-content: center"><svg class="beat" width="20" height="20" viewBox="0 0 24 24" fill="#E0527A" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.8 4.5c2.2 0 3.6 1.3 5.2 3.2 1.6-1.9 3-3.2 5.2-3.2 3.8 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21z"></path></svg></div></div>
+
+<div style="display: flex; padding: 10px 0"><figure class="pol" style="--r: 3deg; width: 52%"><img class="pimg" src="assets/b1636870.jpg" alt="bič bar" loading="lazy" style="aspect-ratio: 4/5"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px">bič bar</figcaption></figure></div>
+
+
+</div>
+
+<div class="tl-row reveal">
+
+
+<div style="display: flex; justify-content: flex-end; padding: 10px 0"><figure class="pol" style="--r: -3deg; width: 52%"><img class="pimg" src="assets/8f6d413c.jpg" alt="nas dvoje" loading="lazy" style="aspect-ratio: 4/5"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px">nas dvoje</figcaption></figure><figure class="pol" style="--r: 3deg; width: 42%; margin: 50px 0 0 6%"><img class="pimg" src="assets/13ec1957.jpg" alt="poljubac u kosu" loading="lazy" style="aspect-ratio: 1"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px">poljubac u kosu</figcaption></figure></div>
+
+<div class="dot" style="display: flex; justify-content: center"><div style="width: 44px; height: 44px; border-radius: 50%; background: #fff; border: 1px solid #E3C3CD; box-sizing: border-box; display: flex; align-items: center; justify-content: center"><svg class="beat" width="20" height="20" viewBox="0 0 24 24" fill="#E0527A" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.8 4.5c2.2 0 3.6 1.3 5.2 3.2 1.6-1.9 3-3.2 5.2-3.2 3.8 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21z"></path></svg></div></div>
+
+
+<div class="tl-text" style="padding-left: 12px"><span style="display: inline-block; background: #FCE1E8; color: #A3294F; font-weight: 700; font-size: 14px; letter-spacing: .06em; border-radius: 8px; padding: 6px 14px">6. 12. 2026.</span><h3 style="margin: 14px 0 10px; font: 400 clamp(1.75rem, 6vw, 2.25rem)/1.1 'DM Serif Display', serif">Dve godine</h3><p style="margin: 0; max-width: 52ch; font-size: 17px; line-height: 1.65; color: #625A5D">Danas slavimo dve godine.</p></div>
+
+</div>
+
+</div>
+</section>
+
+<!-- SNIMCI -->
+<section class="sec" style="background: #FCEEF1; color: #2B2427; padding: 120px 24px 128px; border-top: 1px solid #F0D5DC; border-bottom: 1px solid #F0D5DC">
+<div style="max-width: 1100px; margin: 0 auto">
+<div style="text-align: center; margin-bottom: 64px">
+<p style="margin: 0 0 10px; font-size: 13px; letter-spacing: .4em; color: #A3294F">IZMEĐU SLIKA</p>
+<h2 style="margin: 0; font: 400 clamp(2.25rem, 8vw, 3.5rem)/1.05 'DM Serif Display', serif">Naši snimci</h2>
+</div>
+<div class="vgrid">
+
+<figure class="pol reveal" style="--r: -3deg"><video src="assets/v-baklje.mp4" poster="assets/v-baklje.jpg" muted="" loop="" playsinline="" autoplay="" preload="metadata" aria-label="baklje i ruže" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #EADDE1"></video><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">baklje i ruže</figcaption></figure>
+
+<figure class="pol reveal" style="--r: 2deg"><video src="assets/v-mace.mp4" poster="assets/v-mace.jpg" muted="" loop="" playsinline="" autoplay="" preload="metadata" aria-label="mače" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #EADDE1"></video><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">mače</figcaption></figure>
+
+<figure class="pol reveal" style="--r: -2deg"><video src="assets/v-zalazak.mp4" poster="assets/v-zalazak.jpg" muted="" loop="" playsinline="" autoplay="" preload="metadata" aria-label="zalazak nad gradom" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #EADDE1"></video><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">zalazak nad gradom</figcaption></figure>
+
+<figure class="pol reveal" style="--r: 3deg"><video src="assets/v-nica.mp4" poster="assets/v-nica.jpg" muted="" loop="" playsinline="" autoplay="" preload="metadata" aria-label="vožnja uz more" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #EADDE1"></video><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">vožnja uz more</figcaption></figure>
+
+<figure class="pol reveal" style="--r: -4deg"><video src="assets/v-plaza.mp4" poster="assets/v-plaza.jpg" muted="" loop="" playsinline="" autoplay="" preload="metadata" aria-label="plaža u Nici" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #EADDE1"></video><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">plaža u Nici</figcaption></figure>
+
+<figure class="pol reveal" style="--r: 2deg"><video src="assets/v-noc.mp4" poster="assets/v-noc.jpg" muted="" loop="" playsinline="" autoplay="" preload="metadata" aria-label="noću, nas dvoje" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #EADDE1"></video><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">noću, nas dvoje</figcaption></figure>
+
+<figure class="pol reveal" style="--r: -3deg"><video src="assets/v-ajkula.mp4" poster="assets/v-ajkula.jpg" muted="" loop="" playsinline="" autoplay="" preload="metadata" aria-label="ajkula iznad nas" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #EADDE1"></video><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">ajkula iznad nas</figcaption></figure>
+
+<figure class="pol reveal" style="--r: 3deg"><video src="assets/v-motor.mp4" poster="assets/v-motor.jpg" muted="" loop="" playsinline="" autoplay="" preload="metadata" aria-label="noću na motoru" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #EADDE1"></video><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">noću na motoru</figcaption></figure>
+
+<figure class="pol reveal" style="--r: -2deg"><video src="assets/v-nokti.mp4" poster="assets/v-nokti.jpg" muted="" loop="" playsinline="" autoplay="" preload="metadata" aria-label="tvoji nokti" style="display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; background: #EADDE1"></video><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">tvoji nokti</figcaption></figure>
+
+</div>
+</div>
+</section>
+
+<!-- POGLAVLJE III -->
+<section class="sec" style="background: #FFF8F8; color: #2B2427; padding: 120px 24px 128px">
+<div style="max-width: 1100px; margin: 0 auto">
+<div style="text-align: center; margin-bottom: 40px">
+
+<h2 style="margin: 0 0 12px; font: 400 clamp(2.25rem, 8vw, 3.5rem)/1.05 'DM Serif Display', serif">Naši trenuci</h2>
+<p style="margin: 0; font-size: 17px; color: #6E5F64">Klikni na sliku da je otvoriš preko celog ekrana.</p>
+</div>
+<div role="group" aria-label="Filtriraj slike" style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 56px">
+
+<button class="pill" type="button" data-filter="Sve" aria-pressed="true" style="background: #C23A62; color: #fff">Sve</button>
+
+<button class="pill" type="button" data-filter="Putovanja" aria-pressed="false" style="background: #FFFFFF; color: #6E5F64">Putovanja</button>
+
+<button class="pill" type="button" data-filter="Proslave" aria-pressed="false" style="background: #FFFFFF; color: #6E5F64">Proslave</button>
+
+<button class="pill" type="button" data-filter="Mi" aria-pressed="false" style="background: #FFFFFF; color: #6E5F64">Mi</button>
+
+</div>
+<div id="gal" class="mason" style="columns: 4 220px; column-gap: 32px">
+
+<button class="pbtn" type="button" data-cat="Putovanja" data-i="0" aria-label="Otvori sliku: Budimpešta noću"><figure class="pol" style="--r: -4deg"><img class="pimg" src="assets/586faefb.jpg" alt="Budimpešta noću" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">Budimpešta noću</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="1" aria-label="Otvori sliku: ti spavaš"><figure class="pol" style="--r: 3deg"><img class="pimg" src="assets/4550b0ae.jpg" alt="ti spavaš" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">ti spavaš</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Putovanja" data-i="2" aria-label="Otvori sliku: Monako"><figure class="pol" style="--r: -2deg"><img class="pimg" src="assets/f6293f0b.jpg" alt="Monako" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">Monako</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Proslave" data-i="3" aria-label="Otvori sliku: bele ruže"><figure class="pol" style="--r: 5deg"><img class="pimg" src="assets/27626087.jpg" alt="bele ruže" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">bele ruže</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="4" aria-label="Otvori sliku: čips"><figure class="pol" style="--r: -5deg"><img class="pimg" src="assets/9cbaa786.jpg" alt="čips" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">čips</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Putovanja" data-i="5" aria-label="Otvori sliku: bar na plaži"><figure class="pol" style="--r: 2deg"><img class="pimg" src="assets/b1636870.jpg" alt="bar na plaži" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">bar na plaži</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Proslave" data-i="6" aria-label="Otvori sliku: ogledalo"><figure class="pol" style="--r: -4deg"><img class="pimg" src="assets/8f6d413c.jpg" alt="ogledalo" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">ogledalo</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="7" aria-label="Otvori sliku: autobus"><figure class="pol" style="--r: 3deg"><img class="pimg" src="assets/f38c0ad8.jpg" alt="autobus" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">autobus</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Putovanja" data-i="8" aria-label="Otvori sliku: Budim"><figure class="pol" style="--r: -2deg"><img class="pimg" src="assets/a6b665c3.jpg" alt="Budim" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">Budim</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Proslave" data-i="9" aria-label="Otvori sliku: baloni i mi"><figure class="pol" style="--r: 5deg"><img class="pimg" src="assets/8b85884f.jpg" alt="baloni i mi" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">baloni i mi</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="10" aria-label="Otvori sliku: poljubac u kosu"><figure class="pol" style="--r: -5deg"><img class="pimg" src="assets/13ec1957.jpg" alt="poljubac u kosu" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">poljubac u kosu</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Putovanja" data-i="11" aria-label="Otvori sliku: u avionu"><figure class="pol" style="--r: 2deg"><img class="pimg" src="assets/b499b7b7.jpg" alt="u avionu" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">u avionu</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Proslave" data-i="12" aria-label="Otvori sliku: odelo i baloni"><figure class="pol" style="--r: -4deg"><img class="pimg" src="assets/8ea1d48d.jpg" alt="odelo i baloni" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">odelo i baloni</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="13" aria-label="Otvori sliku: kauč"><figure class="pol" style="--r: 3deg"><img class="pimg" src="assets/918c7d3a.jpg" alt="kauč" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">kauč</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Putovanja" data-i="14" aria-label="Otvori sliku: večera u Nici"><figure class="pol" style="--r: -2deg"><img class="pimg" src="assets/5d3956f2.jpg" alt="večera u Nici" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">večera u Nici</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Proslave" data-i="15" aria-label="Otvori sliku: osamnaest"><figure class="pol" style="--r: 5deg"><img class="pimg" src="assets/b693d622.jpg" alt="osamnaest" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">osamnaest</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="16" aria-label="Otvori sliku: oči"><figure class="pol" style="--r: -5deg"><img class="pimg" src="assets/0182c452.jpg" alt="oči" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">oči</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Putovanja" data-i="17" aria-label="Otvori sliku: pogled kroz maglu"><figure class="pol" style="--r: 2deg"><img class="pimg" src="assets/2c462a99.jpg" alt="pogled kroz maglu" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">pogled kroz maglu</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="18" aria-label="Otvori sliku: burger"><figure class="pol" style="--r: -4deg"><img class="pimg" src="assets/7f5d908a.jpg" alt="burger" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">burger</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Putovanja" data-i="19" aria-label="Otvori sliku: hotelsko ogledalo"><figure class="pol" style="--r: 3deg"><img class="pimg" src="assets/1f8b6f02.jpg" alt="hotelsko ogledalo" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">hotelsko ogledalo</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Proslave" data-i="20" aria-label="Otvori sliku: crno-belo"><figure class="pol" style="--r: -2deg"><img class="pimg" src="assets/2c3b6ad7.jpg" alt="crno-belo" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">crno-belo</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="21" aria-label="Otvori sliku: selfi"><figure class="pol" style="--r: 5deg"><img class="pimg" src="assets/7180befb.jpg" alt="selfi" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">selfi</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Putovanja" data-i="22" aria-label="Otvori sliku: margarita"><figure class="pol" style="--r: -5deg"><img class="pimg" src="assets/fceaf0ee.jpg" alt="margarita" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">margarita</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="23" aria-label="Otvori sliku: zagrljaj"><figure class="pol" style="--r: 2deg"><img class="pimg" src="assets/56e8a375.jpg" alt="zagrljaj" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">zagrljaj</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Putovanja" data-i="24" aria-label="Otvori sliku: plavo nebo"><figure class="pol" style="--r: -4deg"><img class="pimg" src="assets/81e1be78.jpg" alt="plavo nebo" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">plavo nebo</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Proslave" data-i="25" aria-label="Otvori sliku: žurka"><figure class="pol" style="--r: 3deg"><img class="pimg" src="assets/09e8f291.jpg" alt="žurka" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">žurka</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="26" aria-label="Otvori sliku: izbliza"><figure class="pol" style="--r: -2deg"><img class="pimg" src="assets/fed5ee24.jpg" alt="izbliza" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">izbliza</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Putovanja" data-i="27" aria-label="Otvori sliku: zalazak"><figure class="pol" style="--r: 5deg"><img class="pimg" src="assets/f69f4c35.jpg" alt="zalazak" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">zalazak</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="28" aria-label="Otvori sliku: noću"><figure class="pol" style="--r: -5deg"><img class="pimg" src="assets/d8404bca.jpg" alt="noću" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">noću</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="29" aria-label="Otvori sliku: pica u obliku srca"><figure class="pol" style="--r: 2deg"><img class="pimg" src="assets/0292c149.jpg" alt="pica u obliku srca" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">pica u obliku srca</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Putovanja" data-i="30" aria-label="Otvori sliku: zima"><figure class="pol" style="--r: -4deg"><img class="pimg" src="assets/761b7c8d.jpg" alt="zima" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">zima</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="31" aria-label="Otvori sliku: ogledalo, u belom"><figure class="pol" style="--r: 3deg"><img class="pimg" src="assets/41e82c42.jpg" alt="ogledalo, u belom" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">ogledalo, u belom</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="32" aria-label="Otvori sliku: poljubac"><figure class="pol" style="--r: -2deg"><img class="pimg" src="assets/5a227b81.jpg" alt="poljubac" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">poljubac</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="33" aria-label="Otvori sliku: ispod ćebeta"><figure class="pol" style="--r: 5deg"><img class="pimg" src="assets/880a7167.jpg" alt="ispod ćebeta" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">ispod ćebeta</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="34" aria-label="Otvori sliku: grimase"><figure class="pol" style="--r: -5deg"><img class="pimg" src="assets/5b1dd712.jpg" alt="grimase" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">grimase</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="35" aria-label="Otvori sliku: noćna šetnja"><figure class="pol" style="--r: 2deg"><img class="pimg" src="assets/94bcea3a.jpg" alt="noćna šetnja" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">noćna šetnja</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="36" aria-label="Otvori sliku: profil"><figure class="pol" style="--r: -4deg"><img class="pimg" src="assets/b48e7d01.jpg" alt="profil" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">profil</figcaption></figure></button>
+
+<button class="pbtn" type="button" data-cat="Mi" data-i="37" aria-label="Otvori sliku: poljubac u mraku"><figure class="pol" style="--r: 3deg"><img class="pimg" src="assets/0b3ccb64.jpg" alt="poljubac u mraku" loading="lazy"><figcaption style="font: 700 22px Caveat, cursive; text-align: center; padding: 8px 0 12px; color: #2B2427">poljubac u mraku</figcaption></figure></button>
+
+</div>
+</div>
+</section>
+
+<!-- PISMO -->
+<section class="sec" style="background: #FCEEF1; border-top: 1px solid #F0D5DC; padding: 128px 24px 112px; display: flex; justify-content: center">
+<div class="reveal letter" style="max-width: 760px; width: 100%; background: #fff; border: 1px solid #E6DFE1; border-radius: 8px; padding: 64px 48px; box-sizing: border-box; transform: rotate(-1deg); text-align: center">
+<svg class="beat" width="44" height="44" viewBox="0 0 24 24" fill="#E0527A" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.8 4.5c2.2 0 3.6 1.3 5.2 3.2 1.6-1.9 3-3.2 5.2-3.2 3.8 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21z"></path></svg>
+<h2 style="margin: 18px 0 24px; font: 400 clamp(2.25rem, 9vw, 3rem)/1.05 'DM Serif Display', serif">Volim te srećo</h2>
+<p style="margin: 0 auto 18px; max-width: 40ch; text-align: left; font: 500 clamp(1.4rem, 5.6vw, 1.65rem)/1.45 Caveat, cursive; color: #3E3437; overflow-wrap: break-word">Neka te ove uspomene podsete na sve kroz šta smo prošli za ove dve godine i bude dokaz da nas ništa osim smrti neće rastaviti.</p><p style="margin: 0 auto 18px; max-width: 40ch; text-align: left; font: 500 clamp(1.4rem, 5.6vw, 1.65rem)/1.45 Caveat, cursive; color: #3E3437; overflow-wrap: break-word">Tek smo na početku i želim da proživim sa tobom još hiljade i hiljade lepih momenata i do kraja života gledam i divim se tvojoj lepoti i tvom glasu. Ti si za mene jedno savršenstvo bez kojeg život ne mogu da zamislim i boriću se svaki sekund svoga života za nas i našu ljubav, ako Bog da imaćemo naš dom i porodicu i zajedno ćemo izgraditi tvrđavu koju ni najjače oluje i vetrovi neće srušiti.</p><p style="margin: 0 auto 18px; max-width: 40ch; text-align: left; font: 500 clamp(1.4rem, 5.6vw, 1.65rem)/1.45 Caveat, cursive; color: #3E3437; overflow-wrap: break-word">Mnogo te puno volim i cenim iz dana u dan sve više i više, zato ove dve godine su sitno poglavlje u poređenju šta nas čeka u daljem životu i znam da ćemo zajedno prebroditi svaku prepreku ma koliko to nemoguće zvučalo samo zato što imamo jedno drugo.</p>
+<p style="margin: 32px 0 0; font: 700 30px Caveat, cursive; color: #C23A62">Tvoj, Dragan</p>
+</div>
+</section>
+
+<footer style="background: #FFF8F8; border-top: 1px solid #F0D5DC; color: #A3294F; text-align: center; padding: 28px 16px; font-size: 12px; letter-spacing: .2em; line-height: 2">MAŠA &amp; DRAGAN · 6. 12. 2024 - ∞</footer>
+
+</div>
+
+</div>
+<!-- LIGHTBOX -->
+
+<div id="lb" hidden role="dialog" aria-modal="true" aria-label="Slika preko celog ekrana" style="position: fixed; inset: 0; z-index: 90; background: #FFF8F8; display: flex; align-items: center; justify-content: center; gap: 16px; padding: calc(72px + env(safe-area-inset-top)) 16px calc(84px + env(safe-area-inset-bottom)); box-sizing: border-box">
+<button class="ibtn" type="button" id="lbClose" aria-label="Zatvori" style="position: absolute; top: calc(12px + env(safe-area-inset-top)); right: 12px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+<button class="ibtn lbp" type="button" id="lbPrev" aria-label="Prethodna slika"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<figure class="zoom" style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 14px; min-width: 0">
+<img class="lbimg" id="lbImg" src="" alt="" style="display: block; max-height: min(76vh, 900px); max-width: 78vw; width: auto; height: auto; border: 10px solid #fff; outline: 1px solid #EFD9DF">
+<figcaption style="color: #6E5F64; font-size: 14px; letter-spacing: .2em"><span style="font: 700 26px Caveat, cursive; letter-spacing: 0; color: #2B2427; margin-right: 12px" id="lbCap"></span><span id="lbN"></span></figcaption>
+</figure>
+<button class="ibtn lbn" type="button" id="lbNext" aria-label="Sledeća slika"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></button>
+</div>
+
+
+
+<audio id="song" src="assets/pesma.m4a" loop preload="auto"></audio>
+<button id="songBtn" class="ibtn" type="button" aria-label="Pusti pesmu" style="position: fixed; right: calc(16px + env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 80; background: #C23A62; color: #fff"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path id="songIcon" d="M8 5v14l11-7z"></path></svg></button>
+<div id="lock"><div style="min-height: 100vh; min-height: 100svh; width: 100%; box-sizing: border-box; background: #FFF8F8; color: #2B2427; font-family: Nunito, sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 48px; padding: 48px 24px">
+<p style="margin: 0; font: 700 clamp(2.25rem, 10vw, 2.5rem) Caveat, cursive; color: #C23A62">Za Mašu</p>
+
+<div class="env" style="position: relative; width: min(420px, 86vw); aspect-ratio: 3/2; perspective: 900px">
+<div id="envLetter" class="letter" style="position: absolute; left: 6%; right: 6%; top: 8%; height: 84%; background: #FFFDFB; border-radius: 4px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; color: #2B2427; font: 700 clamp(1.25rem, 6vw, 1.75rem)/1.2 Caveat, cursive; z-index: 1; transform: translateY(0)">Hajde da se setimo<br>kako je sve počelo…</div>
+<div style="position: absolute; inset: 0; background: #F7D6DE; border-radius: 6px; clip-path: polygon(0 0, 50% 52%, 100% 0, 100% 100%, 0 100%); z-index: 2"></div>
+<div style="position: absolute; inset: 0; background: #F2C6D1; border-radius: 6px; clip-path: polygon(0 100%, 50% 48%, 100% 100%); z-index: 2"></div>
+<div id="envFlap" class="flap" style="position: absolute; left: 0; right: 0; top: 0; height: 56%; background: #ECB6C5; clip-path: polygon(0 0, 100% 0, 50% 100%); transform: rotateX(0deg); z-index: 3"></div>
+<div id="envSeal" class="seal" style="position: absolute; left: calc(50% - 30px); top: calc(56% - 34px); width: 60px; height: 60px; border-radius: 50%; background: #C23A62; display: flex; align-items: center; justify-content: center; opacity: 1; transition: opacity .3s; z-index: 4">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="#FFE3EA" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.8 4.5c2.2 0 3.6 1.3 5.2 3.2 1.6-1.9 3-3.2 5.2-3.2 3.8 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21z"></path></svg>
+</div>
+</div>
+
+<form id="lockForm" novalidate style="display: flex; flex-direction: column; align-items: center; gap: 14px">
+<label for="sifra" style="font-size: 16px; color: #6E5F64">Šifra je naš datum</label>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center">
+<input id="sifra" class="code" type="text" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="••••••">
+<button class="go" type="submit">Otvori</button>
+</div>
+<p aria-live="polite" style="margin: 0; min-height: 24px; font: 700 22px Caveat, cursive; color: #A3294F" id="lockMsg"></p>
+</form>
+</div></div>
+</div>
+<script>
+const UNIT_TPL = "<div style=\"background: #fff; border: 1px solid #F0D5DC; border-radius: 8px; padding: 22px 6px 18px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 6px\">\n<span class=\"cval\" style=\"font: 400 52px/1 'DM Serif Display', serif; color: #2B2427; font-variant-numeric: tabular-nums\">{{u.val}}</span>\n<span class=\"clab\" style=\"font-size: 13px; letter-spacing: .2em; color: #A3294F\">{{u.label}}</span>\n</div>";
+const GAL = [{"src": "assets/586faefb.jpg", "cap": "Budimpešta noću", "cat": "Putovanja"}, {"src": "assets/4550b0ae.jpg", "cap": "ti spavaš", "cat": "Mi"}, {"src": "assets/f6293f0b.jpg", "cap": "Monako", "cat": "Putovanja"}, {"src": "assets/27626087.jpg", "cap": "bele ruže", "cat": "Proslave"}, {"src": "assets/9cbaa786.jpg", "cap": "čips", "cat": "Mi"}, {"src": "assets/b1636870.jpg", "cap": "bar na plaži", "cat": "Putovanja"}, {"src": "assets/8f6d413c.jpg", "cap": "ogledalo", "cat": "Proslave"}, {"src": "assets/f38c0ad8.jpg", "cap": "autobus", "cat": "Mi"}, {"src": "assets/a6b665c3.jpg", "cap": "Budim", "cat": "Putovanja"}, {"src": "assets/8b85884f.jpg", "cap": "baloni i mi", "cat": "Proslave"}, {"src": "assets/13ec1957.jpg", "cap": "poljubac u kosu", "cat": "Mi"}, {"src": "assets/b499b7b7.jpg", "cap": "u avionu", "cat": "Putovanja"}, {"src": "assets/8ea1d48d.jpg", "cap": "odelo i baloni", "cat": "Proslave"}, {"src": "assets/918c7d3a.jpg", "cap": "kauč", "cat": "Mi"}, {"src": "assets/5d3956f2.jpg", "cap": "večera u Nici", "cat": "Putovanja"}, {"src": "assets/b693d622.jpg", "cap": "osamnaest", "cat": "Proslave"}, {"src": "assets/0182c452.jpg", "cap": "oči", "cat": "Mi"}, {"src": "assets/2c462a99.jpg", "cap": "pogled kroz maglu", "cat": "Putovanja"}, {"src": "assets/7f5d908a.jpg", "cap": "burger", "cat": "Mi"}, {"src": "assets/1f8b6f02.jpg", "cap": "hotelsko ogledalo", "cat": "Putovanja"}, {"src": "assets/2c3b6ad7.jpg", "cap": "crno-belo", "cat": "Proslave"}, {"src": "assets/7180befb.jpg", "cap": "selfi", "cat": "Mi"}, {"src": "assets/fceaf0ee.jpg", "cap": "margarita", "cat": "Putovanja"}, {"src": "assets/56e8a375.jpg", "cap": "zagrljaj", "cat": "Mi"}, {"src": "assets/81e1be78.jpg", "cap": "plavo nebo", "cat": "Putovanja"}, {"src": "assets/09e8f291.jpg", "cap": "žurka", "cat": "Proslave"}, {"src": "assets/fed5ee24.jpg", "cap": "izbliza", "cat": "Mi"}, {"src": "assets/f69f4c35.jpg", "cap": "zalazak", "cat": "Putovanja"}, {"src": "assets/d8404bca.jpg", "cap": "noću", "cat": "Mi"}, {"src": "assets/0292c149.jpg", "cap": "pica u obliku srca", "cat": "Mi"}, {"src": "assets/761b7c8d.jpg", "cap": "zima", "cat": "Putovanja"}, {"src": "assets/41e82c42.jpg", "cap": "ogledalo, u belom", "cat": "Mi"}, {"src": "assets/5a227b81.jpg", "cap": "poljubac", "cat": "Mi"}, {"src": "assets/880a7167.jpg", "cap": "ispod ćebeta", "cat": "Mi"}, {"src": "assets/5b1dd712.jpg", "cap": "grimase", "cat": "Mi"}, {"src": "assets/94bcea3a.jpg", "cap": "noćna šetnja", "cat": "Mi"}, {"src": "assets/b48e7d01.jpg", "cap": "profil", "cat": "Mi"}, {"src": "assets/0b3ccb64.jpg", "cap": "poljubac u mraku", "cat": "Mi"}];
+</script>
+<script src="app.js"></script>
+</body>
+</html>
